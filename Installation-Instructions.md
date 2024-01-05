@@ -17,7 +17,7 @@ Browser specific download locations are located below:
 ## Installation Instructions
 ### Install Method 1 - One Click Installation
 
-Click the following: [Add Web Annoyances Ultralist to Custom uBlock Origin Filters](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/yourduskquibbles/webannoyances/master/ultralist.txt&title=Web%20Annoyances%20Ultralist).
+Click the following: [Add Web Annoyances Ultralist to Custom uBlock Origin Filters](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/LanikSJ/webannoyances/master/ultralist.txt&title=Web%20Annoyances%20Ultralist).
 
 
 ### Install Method 2 - Step-by-Step Installation
@@ -26,7 +26,7 @@ Click the following: [Add Web Annoyances Ultralist to Custom uBlock Origin Filte
 3. From uBlock Origin Dashboard, navigate to the [Filter lists](https://user-images.githubusercontent.com/22258847/39937403-1da7b8b8-553f-11e8-865a-73a3f2fa4bb8.PNG) tab.
 4. Under the [Custom](https://user-images.githubusercontent.com/22258847/39937753-3e898876-5540-11e8-98f0-e192350ee1f8.PNG) section of the Filter lists tab, scroll to the bottom of the page, and tick the 'Import...' checkbox and paste the following URL into the expanded field entry:
 ```
-https://raw.githubusercontent.com/yourduskquibbles/webannoyances/master/ultralist.txt
+https://raw.githubusercontent.com/LanikSJ/webannoyances/master/ultralist.txt
 ```
 5. Click on the [Apply changes](https://user-images.githubusercontent.com/22258847/39937854-92c5d6c4-5540-11e8-9559-99c2923f896b.png) button located at the top right of screen.
 
