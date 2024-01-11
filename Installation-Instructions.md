@@ -1,13 +1,12 @@
 ## Requirements
 This filter list aims to remove annoying web elements that block your view of the screen and is created and optimized using the [uBlock Origin Extended Syntax](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax).
 
-For the best user experience, please use this filter list with [uBlock Origin](https://github.com/gorhill/uBlock) or [Nano Adblocker](https://github.com/NanoAdblocker/NanoCore).
+For the best user experience, please use this filter list with [AdGuard](https://adguard.com) or [uBlock Origin](https://github.com/gorhill/uBlock).
 
 Browser specific download locations are located below:
 ### Desktop
 - [uBlock Origin for Google Chrome](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)
 - [uBlock Origin for Mozilla FireFox](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
-- [Nano Adblocker for Microsoft Edge](https://www.microsoft.com/en-us/p/nano-adblocker/9nsxdx2tdb3v/)
 - [uBlock Origin for Apple Safari](https://github.com/el1t/uBlock-Safari#installation)
 - [uBlock Origin for Opera](https://addons.opera.com/pl/extensions/details/ublock/)
 
