@@ -2,13 +2,13 @@
 
 ## Demonstration 1 - [nytimes.com](https://www.nytimes.com)
 
-## Browsing [nytimes.com](https://www.nytimes.com) _Without_ Web Annoyances Ultralist
+### Browsing [nytimes.com](https://www.nytimes.com) _Without_ Web Annoyances Ultralist
 
 ![demo01without](https://user-images.githubusercontent.com/22258847/36219779-7d1d3900-1186-11e8-87d2-11e9430c995e.gif)
 
 Note in the above demonstration that the website header is overlaid (or fixed) at the top of the webpage reducing your readable screen size as you scroll through the page.
 
-## Browsing [nytimes.com](https://www.nytimes.com) _With_ Web Annoyances Ultralist
+### Browsing [nytimes.com](https://www.nytimes.com) _With_ Web Annoyances Ultralist
 
 ![demo01with](https://user-images.githubusercontent.com/22258847/36219830-a622c3c4-1186-11e8-8652-c50f7ceaebfd.gif)
 
