@@ -1,4 +1,6 @@
-# Demonstration 1 - [nytimes.com](https://www.nytimes.com)
+# Demos
+
+## Demonstration 1 - [nytimes.com](https://www.nytimes.com)
 
 ## Browsing [nytimes.com](https://www.nytimes.com) _Without_ Web Annoyances Ultralist
 
