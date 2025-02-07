@@ -1,3 +1,5 @@
+# Web Annoyances Ultralist
+
 Welcome to the [Web Annoyances Ultralist](https://github.com/LanikSJ/webannoyances) wiki!
 
 * [Installation Instructions](https://github.com/LanikSJ/webannoyances/wiki/Installation-Instructions)
